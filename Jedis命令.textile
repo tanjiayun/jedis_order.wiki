@@ -82,4 +82,4 @@
      hlen(key)：返回名称为key的hash中元素个数
      hkeys(key)：返回名称为key的hash中所有键
      hvals(key)：返回名称为key的hash中所有键对应的value
-     hgetall(key)：返回名称为key的hash中所有的键（field）及其对应的value
+     hgetall(key)：返回名称为key的hash中所有的键（field）及其对应的value************
